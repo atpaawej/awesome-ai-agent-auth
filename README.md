@@ -55,6 +55,7 @@ A comprehensive, curated index of **AI agent authentication and authorization** 
 - [Merge Agent Handler](https://www.merge.dev) — Enterprise MCP gateway with DLP, monitoring, and unified SaaS credential management.
 - [Aembit](https://aembit.io) — Workload and non-human identity access management.
 - **Microsoft Entra Agent ID** — Native workload identity and governance for enterprise agents in Microsoft 365 / Azure.
+- [YPipe](https://ypipe.com/) ([`iunera/ypipe`](https://github.com/iunera/ypipe)) — Self-hosted KnowledgePipe Context and MCP gateway with multi-tenant isolation and deterministic PII/secret redaction.
 
 ## Open-Source SDKs, IdPs & Tooling
 
