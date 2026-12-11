@@ -29,7 +29,7 @@ A comprehensive, curated index of **AI agent authentication and authorization** 
 ## Protocols & Discovery Conventions
 
 - [Agent Auth Protocol (`better-auth/agent-auth`)](https://github.com/better-auth/agent-auth) — Open-source protocol and implementation treating runtime AI agents as first-class principals with cryptographic identity, capability-based authorization, and service discovery.
-- [`auth.md` Discovery Convention](https://agentonboard.xyz/blog/ai-agent-auth-explained) — Lightweight Markdown discovery convention (`/auth.md` and `/.well-known/auth.md`) adopted by agent-ready apps (including [Firecrawl's `auth.md`](https://www.firecrawl.dev/auth.md)) to advertise Domain, sign-in endpoints, and rejection rules without bloating prompt context.
+- [`auth.md` Discovery Convention](https://agentonboard.xyz/blog/ai-agent-auth) — Lightweight Markdown discovery convention (`/auth.md` and `/.well-known/auth.md`) adopted by agent-ready apps (including [Firecrawl's `auth.md`](https://www.firecrawl.dev/auth.md)) to advertise Domain, sign-in endpoints, and rejection rules without bloating prompt context.
 - **ID-JAG (Identity Assertion Authorization Grant)** — Cross-app authorization standard combining OAuth Token Exchange and JWT Bearer grants so enterprise IdPs can issue short-lived, scoped tokens for agents without interactive login popups.
 
 ## Platforms & Identity Infrastructure (2026)
@@ -81,7 +81,7 @@ Modern agent auth composes six distinct layers rather than a single protocol:
 
 ## Further Reading
 
-- [AI Agent Auth Explained: Identity, Scoped Tokens, MCP & Standards (2026)](https://agentonboard.xyz/blog/ai-agent-auth-explained) — Inbound vs. outbound auth, IETF/MCP standards, and TypeScript/Python verification code.
+- [AI Agent Auth Explained: Identity, Scoped Tokens, MCP & Standards (2026)](https://agentonboard.xyz/blog/ai-agent-auth) — Inbound vs. outbound auth, IETF/MCP standards, and TypeScript/Python verification code.
 - [9 Best AI Agent Authentication Platforms in 2026 (Firecrawl)](https://www.firecrawl.dev/blog/best-ai-agent-authentication-platforms) — Detailed comparison of Composio, AgentID by AgentMail, Auth0, Arcade, Nango, WorkOS, AWS AgentCore, Stytch, and Keycard.
 - [How to Authenticate AI Agents Without OAuth or Shared API Keys](https://agentonboard.xyz/blog/authenticate-ai-agents-without-oauth) — Why browser redirects and static API keys break in production agent loops.
 - [Persistent AI Agent Identities](https://agentonboard.xyz/blog/persistent-agent-identities) — Separating multiple agents under one user with per-agent domain rules and pause controls.
